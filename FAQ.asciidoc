@@ -125,3 +125,49 @@ HTTP Response Status : `403 Forbidden`
 http://time.ewha.or.kr/domestic.html 
 
 이후에도 동일한 오류가 발생할 경우에는 `X-Timestamp` 를 최대한 호출 직전에 생성하도록 하거나 네트워크 지연이 있는지 확인해볼 필요가 있습니다.
+
+==== Q. 타겟팅별 등록 가능한 대상과 캠페인은 어떻게 되나요?
+
+광고주가 설정할 수 있는 타겟팅은 아래의 9가지가 있습니다.
+
+* 요일 시간 타겟팅 (TIME_WEEKLY_TARGET)
+* 지역 타겟팅 (REGIONAL_TARGET)
+* 매체 타겟팅 (MEDIA_TARGET)
+* PC/Mobile 타겟팅 (PC_MOBILE_TARGET)
+* 노출 제한 키워드 타겟팅 (RESTRICT_KEYWORD_TARGET)
+* 검색어 없는 경우 광고 노출 제외 타겟팅 (NON_SEARCH_KEYWORD_TARGET)
+* 성별 타겟팅 (GENDER_TARGET)
+* 기간 타겟팅 (PERIOD_TARGET)
+* 광고 태그 타겟팅 (AD_TAG)
+
+
+타겟팅은 기본 적으로 그룹에 적용되지만 몇몇 타겟팅은 캠페인 유형별 특정 그룹, 소재에 적용됩니다.
+
+##### 광고 그룹에 등록 가능한 타겟팅
+
+[width=100%, options="header"]
+|==========================
+|타겟팅 | 대상 캠페인 
+|요일 시간 타겟팅 (TIME_WEEKLY_TARGET) | 파워링크, 플레이스, 파워 컨텐츠, 쇼핑 캠페인 
+|지역 타겟팅 (REGIONAL_TARGET) | 파워링크, 플레이스, 파워 컨텐츠 
+|매체 타겟팅 (MEDIA_TARGET) | 파워링크, 파워 컨텐츠, 쇼핑 캠페인 
+|PC/Mobile 타겟팅 (PC_MOBILE_TARGET) | 파워링크, 파워 컨텐츠, 쇼핑 캠페인 
+|노출 제한 키워드 타겟팅 (RESTRICT_KEYWORD_TARGET) | 쇼핑 캠페인 (제외 키워드)
+|검색어 없는 경우 광고 노출 제외 타겟팅 (NON_SEARCH_KEYWORD_TARGET) | 쇼핑 캠페인 (제외 키워드)
+|성별 타겟팅 (GENDER_TARGET) | 플레이스
+|==========================
+
+
+##### 광고 소재에 등록 가능한 타겟팅
+
+[width=100%, options="header"]
+|==========================
+|타겟팅 | 대상 캠페인 | 등록 가능 대상
+|노출 제한 키워드 타겟팅 (RESTRICT_KEYWORD_TARGET) | 쇼핑 캠페인 | 소재 (제외 키워드)
+|검색어 없는 경우 광고 노출 제외 타겟팅 (NON_SEARCH_KEYWORD_TARGET)  | 쇼핑 캠페인 | 소재 (제외 키워드)
+|광고 태그 타겟팅 (AD_TAG) | 쇼핑 캠페인 | 소재 (태그)
+|요일 시간 타겟팅 (TIME_WEEKLY_TARGET) | 브랜드 검색 | 소재
+|기간 타겟팅 (PERIOD_TARGET) | 브랜드 검색 | 소재
+|==========================
+
+위에 설정 가능한 타겟팅 조건 외에 다른 타겟팅을 등록 요청할 경우 등록이 되지 않습니다.
