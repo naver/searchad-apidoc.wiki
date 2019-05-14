@@ -171,3 +171,48 @@ http://time.ewha.or.kr/domestic.html
 |==========================
 
 위에 설정 가능한 타겟팅 조건 외에 다른 타겟팅을 등록 요청할 경우 등록이 되지 않습니다.
+
+==== Q. 키워드 확장 Beta는 어떻게 사용하나요?
+
+`키워드 확장 Beta` 는 광고그룹의 설정을 수정하여 사용과 미사용을 적용할 수 있습니다.
+광고 그룹에서 `키워드 확장 Beta` 와 관련된 프로퍼티는 다음과 같습니다.
+
+[width=100%, options="header"]
+|==========================
+| 프로퍼티 이름 | 값 | 설명 
+| useKeywordPlus | true 또는 false | 키워드 확장 Beta 사용여부를 나타냅니다.
+| keywordPlusWeight | 1 ~ 999999 | 키워드 확장 Beta의 입찰가 가중치(%) 값을 나타냅니다.
+|==========================
+
+`키워드 확장 Beta` 기능의 수정 (사용, 미사용, 입찰가 가중치 변경)은 
+link:http://naver.github.io/searchad-apidoc/#/operations/PUT/~2Fncc~2Fadgroups~2F%7BadgroupId%7D%7B%3Ffields%7D[Adgroup update (by fields)] API를 이용합니다.
+
+===== 키워드 확장 Beta 사용함 설정 Json 예제
+```
+{
+  useKeywordPlus: true,
+  keywordPlusWeight: 150
+}
+```
+
+===== 키워드 확장 Beta 사용안함 설정 Json 예제
+```
+{
+  useKeywordPlus: false,
+  keywordPlusWeight: 100
+}
+```
+
+`키워드 확장 Beta` 의 기능을 사용하면서 특정 키워드의 노출을 제한하고 싶을 경우 노출 제한 키워드를 등록하셔야 합니다.
+노출 제한 키워드의 등록은 link:http://naver.github.io/searchad-apidoc/#/operations/POST/~2Fncc~2Fadgroups~2F%7BadgroupId%7D~2Frestricted-keywords[create (keyword plus restricted keywords)],
+등록된 노출 제한 키워드 삭제는 link:http://naver.github.io/searchad-apidoc/#/operations/DELETE/~2Fncc~2Fadgroups~2F%7BadgroupId%7D~2Frestricted-keywords%7B%3Fids%7D[delete (keyword plus restricted keywords)] API를 이용합니다.
+
+===== 노출 제한 키워드 등록 Json 예제
+```
+[{"nccAdgroupId":"grp-a001-01-XXXXXXXXX","keyword":"이어폰","description":"","type":"KEYWORD_PLUS_RESTRICT"}]
+```
+
+===== 노출 제한 키워드 삭제 Request 예제
+```
+/ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XXXXXX,rst-a001-00-YYYY
+```
