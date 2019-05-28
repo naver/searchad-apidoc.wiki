@@ -98,6 +98,61 @@ java로 조금 더 쉽게 설명드리면, Math.pow 메서드를 이용하셔서
 매체 타게팅과 관련해서는 노출 매체 유형 중에 상위 매체로는 검색 매체와 콘텐츠 매체가 존재하며,
 각 상위 매체별 하위 매체로는 네이버 매체와 파트너 매체로 구분됩니다. 타게팅 설정을 통해 원하는 매체를 선택하면, 해당 매체에만 광고가 노출됩니다.
 
+===== Target JSON Sample (모든 매체)
+
+```
+{
+	"type": 1,
+	"search": [],
+	"contents": [],
+	"white": {
+		"media": null,
+		"mediaGroup": null
+	},
+	"black": {
+		"media": null,
+		"mediaGroup": null
+	}
+}
+```
+
+===== Target JSON Sample (네트워크 선택)
+
+```
+{
+	"type": 2,
+	"search": ["naver", "partner"],
+	"contents": ["naver", "partner"],
+	"black": {
+		"media": [],
+		"mediaGroup": []
+	},
+	"white": {
+		"media": null,
+		"mediaGroup": null
+	}
+}
+```
+
+===== Target JSON Sample (특정 매체 지정)
+
+```
+{
+	"type": 3,
+	"white": {
+		"media": [12836, 12835, 11676],
+		"mediaGroup": []
+	},
+	"search": [],
+	"contents": [],
+	"black": {
+		"media": null,
+		"mediaGroup": null
+	}
+}
+```
+
+
 매체 타게팅과 관련해서는 아래의 링크를 참고하시면 도움이 될 것 같습니다.
 
 https://saedu.naver.com/help/faq/ncc/view.nhn?faqSeq=180
