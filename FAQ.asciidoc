@@ -264,7 +264,22 @@ link:http://naver.github.io/searchad-apidoc/#/operations/PUT/~2Fncc~2Fadgroups~2
 
 ===== 노출 제한 키워드 등록 Json 예제
 ```
-[{"nccAdgroupId":"grp-a001-01-XXXXXXXXX","keyword":"이어폰","description":"","type":"KEYWORD_PLUS_RESTRICT"}]
+POST /ncc/adgroups/grp-a001-01-XXXXXXXXX/restricted-keywords
+
+[
+  {
+    "nccAdgroupId":"grp-a001-01-XXXXXXXXX",
+    "keyword":"이어폰",
+    "description":"노출 제한 키워드 추가",
+    "type":"KEYWORD_PLUS_RESTRICT"
+  },
+  {
+    "nccAdgroupId":"grp-a001-01-XXXXXXXXX",
+    "keyword":"냉장고",
+    "description":"노출 제한 키워드 추가",
+    "type":"KEYWORD_PLUS_RESTRICT"
+  }
+]
 ```
 
 ===== 노출 제한 키워드 삭제 Request 예제
