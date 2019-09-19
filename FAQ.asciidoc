@@ -286,3 +286,18 @@ POST /ncc/adgroups/grp-a001-01-XXXXXXXXX/restricted-keywords
 ```
 DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XXXXXX,rst-a001-00-YYYY
 ```
+
+==== Q. 캠페인 유형별 등록가능한 그룹 유형은 어떻게 되나요?
+캠페인 유형별 등록 가능한 그룹의 유형은 아래와 같습니다.
+
+[width=100%, options="header"]
+|==========================
+| 캠페인 유형 코드 | 그룹 유형 코드 | 등록가능 사업 채널 코드 | 설명 
+| WEB_SITE | WEB_SITE | SITE | 파워링크 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| SHOPPING | SHOPPING | MALL | 쇼핑 캠페인에 SHOPPING 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 MALL 채널만 등록 가능합니다.
+| SHOPPING | CATALOG | CATALOG | 쇼핑 캠페인에 CATALOG 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 CATALOG 채널만 등록 가능합니다.
+| BRAND_SEARCH | WEB_SITE | SITE | 브랜드 검색 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| PLACE | PLACE | PLACE | 플레이스 캠페인은 PLACE 그룹 유형, 그리고 PLACE 그룹 유형은 PLACE 채널만 등록 가능합니다.
+| POWER_CONTENTS | INFORMATION | CONTENTS | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
+| POWER_CONTENTS | PRODUCT | CONTENTS | 파워컨텐츠 캠페인은 PRODUCT 그룹 유형은 등록 가능합니다. 또한 PRODUCT 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
+|==========================
