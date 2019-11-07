@@ -1,0 +1,60 @@
+:toc:
+
+---
+
+== FAQ
+
+==== Q. 연간 키워드 검색수 추이 API 제공여부
+특정 키워드의 과거 1년간의 검색수 추이는 연관키워드의 선택에 도움을 드리고자 그래프 UI 형태로만 제공드리며,
+네이버 검색광고 API 서비스를 통해서는 제공드리지 않습니다.
+검색수 추이에 대한 정보는 검색광고가 아니라 네이버 차원에서 네이버데이터랩을 운영하고 있는데요.
+기간과 내용이 더 상세한 데이터가 제공되고 있으니 활용을 검토해 보시면 좋을 것 같습니다.
+단, 이 API의 경우는 절대값이 아닌 조회기간 중 최대값을 기준으로 구성된 상대값이라는 점 주의 부탁드립니다.
+네이버 데이터랩 API 안내 : https://developers.naver.com/products/datalab/
+
+==== Q. timeRange 기준 범위
+- breakdown 이 없는 일반 리포트
+  * 제공기간: 2년
+  * 데이터 윈도우: 92일(약 3개월) 
+- breakdown이 있는 일반 리포트 (캠페인 타입에 따라 다름)
+  * 캠페인 타입 | 제공기간 | 데이터 윈도우
+. 파워링크	| 7 | 7
+. 쇼핑검색	| 7 | 7
+. 파워컨텐츠 | 7 | 7
+. 브랜드검색 | 120 | 90
+. 신제품 | 7 | 7
+. 플레이스 광고 | 120 | 90
+
+==== Q. stat 지표 항목 의미
+- impCnt		노출수
+- clkCnt		클릭수
+- ctr		클릭률
+- cpc		평균클릭비용
+- salesAmt	총비용
+- ccnt		전환수
+- crto		전환율
+- convAmt		전환매출액
+- ror		광고수익률 (전환매출/총비용
+- cpConv		전환당비용 (총비용/전환수)
+- avgRnk		평균노출순위
+- pcNxAvgRnk	PC 통검 평균노출순위
+- mblNxAvgRnk	모바일 통검 평균노출순위
+- recentAvgRnk	최근 통검 평균노출순위
+- viewCnt		동영상조회수
+
+==== Q. stat report 항목별 기간
+- AD: 365일 (광고효과보고서)
+- AD_DETAIL: 180일 (광고효과상세보고서)
+- AD_CONVERSION: 365일 (광고전환보고서)
+- AD_CONVERSION_DETAIL: 45일 (광고전환상세보고서)
+- ADEXTENSION: 365일 (확장소재효과보고서)
+- ADEXTENSION_CONVERSION: 365일 (확장소재전환보고서)
+- NAVERPAY_CONVERSION: 365일 (네이버페이보고서)
+- EXPKEYWORD: 365일 (키워드확장광고효과보고서)
+- SHOPPINGKEYWORD_DETAIL: 180일 (쇼핑검색광고키워드상세보고서)
+- SHOPPINGKEYWORD_CONVERSION_DETAIL: 45일 (쇼핑검색광고키워드상세전환보고서)
+
+
+==== Q. statType 을 통해서 제공되는 보고서 종류
+ - 쇼핑검색에서 NPLA_SCH_KEYWORD custom 보고서 (쇼핑검색의 키워드별 보고서)
+ - 브랜드검색에서 BRND_CONTRACT custom 보고서 (브랜드검색의 계약별 보고서)
