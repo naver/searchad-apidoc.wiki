@@ -329,3 +329,18 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | POWER_CONTENTS | INFORMATION | CONTENTS | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
 | POWER_CONTENTS | PRODUCT | CONTENTS | 파워컨텐츠 캠페인은 PRODUCT 그룹 유형은 등록 가능합니다. 또한 PRODUCT 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
 |==========================
+
+==== Q. 각 항목의 상태와 상태이유 계산 방식은 어떻게 되나요?.
+네이버 검색광고 API에서 제공해 드리는 각 항목의 `status`, `statusReason` 은 다음과 같이 계산이 됩니다.
+경우에 따라 상위 항목의 상태값을 같이 확인해야 할 필요가 있습니다.
+
+[width=100%, options="header"]
+|==========================
+| 항목 | 상태/이유 계산 방식 
+| 캠페인 | 광고주의 비즈머니 상태와 캠페인 ON/OFF, 일일 허용 예산, 노출 기간 설정이 계산된 값
+| 광고 그룹 | 광고주의 비즈머니 상태, 캠페인의 상태, PC 사업 채널/ Mobile 사업 채널 상태, 그룹의 ON/OFF, PC/Mobile 타겟, 그룹의 일일 허용 예산 상태가 계산된 값.
+| 확장 소재 | PC/Mobile 사업 채널 상태, 확장 소재의 노출 기간 설정, 확장 소재의 검수 상태가 계산된 값
+| 소재 | 소재의 검수상태, ON/OFF가 계산된 값
+| 키워드 | 키워드의 검수상태, ON/OFF가 계산된 값
+| 사업 채널 | 사업 체널의 PC/Mobile 검수 상태, 외부 연동시 연동된 상태값이 계산된 값
+|==========================
