@@ -320,16 +320,16 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 
 [width=100%, options="header"]
 |==========================
-| 캠페인 유형 코드 | 그룹 유형 코드 (Master Report Code) | 등록가능 사업 채널 코드 | 설명 
-| WEB_SITE | WEB_SITE(1) | SITE | 파워링크 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
-| SHOPPING | SHOPPING(2) | MALL | 쇼핑 캠페인에 SHOPPING 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 MALL 채널만 등록 가능합니다.
-| SHOPPING | CATALOG(7) | CATALOG | 쇼핑 캠페인에 CATALOG 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 CATALOG 채널만 등록 가능합니다.
-| SHOPPING | SHOPPING_BRAND(9) | BRAND_STORE | 쇼핑 캠페인에 SHOPPING_BRAND 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 BRAND_STORE 채널만 등록 가능합니다.
-| BRAND_SEARCH | BRAND_SEARCH(5) | SITE | 브랜드 검색 캠페인은 BRAND_SEARCH 그룹 유형, 그리고 BRAND_SEARCH 그룹 유형은 SITE 채널만 등록 가능합니다.
-| BRAND_SEARCH | BRAND_ZONE(8) | SITE | 브랜드 검색 캠페인은 BRAND_ZONE 그룹 유형, 그리고 BRAND_ZONE 그룹 유형은 SITE 채널만 등록 가능합니다.
-| PLACE | PLACE(6) | PLACE | 플레이스 캠페인은 PLACE 그룹 유형, 그리고 PLACE 그룹 유형은 PLACE 채널만 등록 가능합니다.
-| PLACE | LOCAL_AD(10) | PLACE | 플레이스 캠페인은 LOCAL_AD 그룹 유형, 그리고 PLACE 채널만 등록 가능합니다.
-| POWER_CONTENTS | INFORMATION(3) | CONTENTS | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
+| 캠페인 유형 코드 (Master Report Code) | 그룹 유형 코드 (Master Report Code) | 등록가능 사업 채널 코드 (Master Report Code) | 설명 
+| WEB_SITE(1) | WEB_SITE(1) | SITE(1) | 파워링크 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| SHOPPING(2) | SHOPPING(2) | MALL(6) | 쇼핑 캠페인에 SHOPPING 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 MALL 채널만 등록 가능합니다.
+| SHOPPING(2) | CATALOG(7) | CATALOG(9) | 쇼핑 캠페인에 CATALOG 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 CATALOG 채널만 등록 가능합니다.
+| SHOPPING(2) | SHOPPING_BRAND(9) | BRAND_STORE(11) | 쇼핑 캠페인에 SHOPPING_BRAND 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 BRAND_STORE 채널만 등록 가능합니다.
+| BRAND_SEARCH(4) | BRAND_SEARCH(5) | SITE(1) | 브랜드 검색 캠페인은 BRAND_SEARCH 그룹 유형, 그리고 BRAND_SEARCH 그룹 유형은 SITE 채널만 등록 가능합니다.
+| BRAND_SEARCH(4) | BRAND_ZONE(8) | SITE(1) | 브랜드 검색 캠페인은 BRAND_ZONE 그룹 유형, 그리고 BRAND_ZONE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| PLACE(6) | PLACE(6) | PLACE(8) | 플레이스 캠페인은 PLACE 그룹 유형, 그리고 PLACE 그룹 유형은 PLACE 채널만 등록 가능합니다.
+| PLACE(6) | LOCAL_AD(10) | PLACE(8) | 플레이스 캠페인은 LOCAL_AD 그룹 유형, 그리고 PLACE 채널만 등록 가능합니다.
+| POWER_CONTENTS(3) | INFORMATION(3) | CONTENTS(7) | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
 |==========================
 
 ==== Q. 각 항목의 상태와 상태이유 계산 방식은 어떻게 되나요?.
@@ -393,4 +393,51 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | AD_EXTENSION_ABNORMAL_INTERLOCK | 확장 소재 연동 상태 비정상 
 | LACK_OF_ACCOUNT_BALANCE | 계정 예산 부족 
 | REFUND_IN_PROGRESS | 환불 진행중 
+|==========================
+
+==== Q. 광고 관리의 문자열 코드와 Master Report의 숫자 코드는 어떻게 매핑이 되나요?
+문자열 코드와 숫자형 코드는 아래와 같이 연결이 됩니다.
+
+* 캠페인 유형
+[width=100%, options="header"]
+|==========================
+| 문자열 코드 | 숫자 코드 | 설명 
+| WEB_SITE | 1 | 파워링크 캠페인
+| SHOPPING | 2 | 쇼핑검색 캠페인
+| POWER_CONTENTS | 3 | 파워컨텐츠 캠페인
+| BRAND_SEARCH | 4 | 브랜드검색 캠페인
+| PLACE | 6 | 플레이스 캠페인
+|==========================
+
+* 광고그룹 유형
+[width=100%, options="header"]
+|==========================
+| 문자열 코드 | 숫자 코드 | 설명 
+| WEB_SITE | 1 | 파워링크 그룹
+| SHOPPING | 2 | 쇼핑몰 상품형 그룹
+| INFORMATION | 3 | 파워컨텐츠 그룹
+| BRAND_SEARCH | 5 | 브랜드 검색 일반 그룹
+| PLACE | 6 | 지역 소상공인 그룹
+| CATALOG | 7 | 제품 카탈로그 그룹
+| BRAND_ZONE | 8 | 브랜드 검색 브랜드존 그룹
+| SHOPPING_BRAND | 9 | 쇼핑 브랜드 그룹
+| LOCAL_AD | 10 | 플레이스 검색 그룹
+|==========================
+
+* 비즈채널 유형
+[width=100%, options="header"]
+|==========================
+| 문자열 코드 | 숫자 코드 | 설명 
+| SITE | 1 | 웹사이트
+| PHONE | 2 | 전화번호
+| ADDRESS | 3 | 위치정보
+| BOOKING | 4 | 네이버 예약
+| TALK | 5 | 네이버 톡톡
+| MALL | 6 | 쇼핑몰
+| CONTENTS| 7 | 콘텐츠
+| PLACE | 8 | 플레이스
+| CATALOG | 9 | 쇼핑 제조사
+| NAVER_TV | 10 | 네이버 TV
+| BRAND_STORE | 11 | 쇼핑 브랜드 스토어(브랜드검색)
+| SHOPPING_BRAND | 12 | 네이버쇼핑 브랜드(쇼핑검색광고)
 |==========================
