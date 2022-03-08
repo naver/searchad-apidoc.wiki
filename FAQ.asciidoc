@@ -325,7 +325,8 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | SHOPPING | SHOPPING | MALL | 쇼핑 캠페인에 SHOPPING 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 MALL 채널만 등록 가능합니다.
 | SHOPPING | CATALOG | CATALOG | 쇼핑 캠페인에 CATALOG 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 CATALOG 채널만 등록 가능합니다.
 | SHOPPING | SHOPPING_BRAND | BRAND_STORE | 쇼핑 캠페인에 SHOPPING_BRAND 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 BRAND_STORE 채널만 등록 가능합니다.
-| BRAND_SEARCH | WEB_SITE | SITE | 브랜드 검색 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| BRAND_SEARCH | BRAND_SEARCH | SITE | 브랜드 검색 캠페인은 BRAND_SEARCH 그룹 유형, 그리고 BRAND_SEARCH 그룹 유형은 SITE 채널만 등록 가능합니다.
+| BRAND_SEARCH | BRAND_ZONE | SITE | 브랜드 검색 캠페인은 BRAND_ZONE 그룹 유형, 그리고 BRAND_ZONE 그룹 유형은 SITE 채널만 등록 가능합니다.
 | PLACE | PLACE | PLACE | 플레이스 캠페인은 PLACE 그룹 유형, 그리고 PLACE 그룹 유형은 PLACE 채널만 등록 가능합니다.
 | PLACE | LOCAL_AD | PLACE | 플레이스 캠페인은 LOCAL_AD 그룹 유형, 그리고 PLACE 채널만 등록 가능합니다.
 | POWER_CONTENTS | INFORMATION | CONTENTS | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
