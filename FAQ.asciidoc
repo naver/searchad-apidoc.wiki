@@ -320,16 +320,16 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 
 [width=100%, options="header"]
 |==========================
-| 캠페인 유형 코드 | 그룹 유형 코드 | 등록가능 사업 채널 코드 | 설명 
-| WEB_SITE | WEB_SITE | SITE | 파워링크 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
-| SHOPPING | SHOPPING | MALL | 쇼핑 캠페인에 SHOPPING 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 MALL 채널만 등록 가능합니다.
-| SHOPPING | CATALOG | CATALOG | 쇼핑 캠페인에 CATALOG 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 CATALOG 채널만 등록 가능합니다.
-| SHOPPING | SHOPPING_BRAND | BRAND_STORE | 쇼핑 캠페인에 SHOPPING_BRAND 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 BRAND_STORE 채널만 등록 가능합니다.
-| BRAND_SEARCH | BRAND_SEARCH | SITE | 브랜드 검색 캠페인은 BRAND_SEARCH 그룹 유형, 그리고 BRAND_SEARCH 그룹 유형은 SITE 채널만 등록 가능합니다.
-| BRAND_SEARCH | BRAND_ZONE | SITE | 브랜드 검색 캠페인은 BRAND_ZONE 그룹 유형, 그리고 BRAND_ZONE 그룹 유형은 SITE 채널만 등록 가능합니다.
-| PLACE | PLACE | PLACE | 플레이스 캠페인은 PLACE 그룹 유형, 그리고 PLACE 그룹 유형은 PLACE 채널만 등록 가능합니다.
-| PLACE | LOCAL_AD | PLACE | 플레이스 캠페인은 LOCAL_AD 그룹 유형, 그리고 PLACE 채널만 등록 가능합니다.
-| POWER_CONTENTS | INFORMATION | CONTENTS | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
+| 캠페인 유형 코드 | 그룹 유형 코드 (Master Report Code) | 등록가능 사업 채널 코드 | 설명 
+| WEB_SITE | WEB_SITE(1) | SITE | 파워링크 캠페인은 WEB_SITE 그룹 유형, 그리고 WEB_SITE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| SHOPPING | SHOPPING(2) | MALL | 쇼핑 캠페인에 SHOPPING 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 MALL 채널만 등록 가능합니다.
+| SHOPPING | CATALOG(7) | CATALOG | 쇼핑 캠페인에 CATALOG 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 CATALOG 채널만 등록 가능합니다.
+| SHOPPING | SHOPPING_BRAND(9) | BRAND_STORE | 쇼핑 캠페인에 SHOPPING_BRAND 그룹 유형은 등록 가능합니다. 또한 해당 그룹 유형은 BRAND_STORE 채널만 등록 가능합니다.
+| BRAND_SEARCH | BRAND_SEARCH(5) | SITE | 브랜드 검색 캠페인은 BRAND_SEARCH 그룹 유형, 그리고 BRAND_SEARCH 그룹 유형은 SITE 채널만 등록 가능합니다.
+| BRAND_SEARCH | BRAND_ZONE(8) | SITE | 브랜드 검색 캠페인은 BRAND_ZONE 그룹 유형, 그리고 BRAND_ZONE 그룹 유형은 SITE 채널만 등록 가능합니다.
+| PLACE | PLACE(6) | PLACE | 플레이스 캠페인은 PLACE 그룹 유형, 그리고 PLACE 그룹 유형은 PLACE 채널만 등록 가능합니다.
+| PLACE | LOCAL_AD(10) | PLACE | 플레이스 캠페인은 LOCAL_AD 그룹 유형, 그리고 PLACE 채널만 등록 가능합니다.
+| POWER_CONTENTS | INFORMATION(3) | CONTENTS | 파워컨텐츠 캠페인은 INFORMATION 그룹 유형은 등록 가능합니다. 또한 INFORMATION 그룹 유형은 CONTENTS 채널만 등록 가능합니다.
 |==========================
 
 ==== Q. 각 항목의 상태와 상태이유 계산 방식은 어떻게 되나요?.
