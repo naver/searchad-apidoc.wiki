@@ -53,6 +53,10 @@
 - EXPKEYWORD: 365일 (키워드확장광고효과보고서)
 - SHOPPINGKEYWORD_DETAIL: 180일 (쇼핑검색광고키워드상세보고서)
 - SHOPPINGKEYWORD_CONVERSION_DETAIL: 45일 (쇼핑검색광고키워드상세전환보고서)
+- SHOPPINGBRANDPRODUCT: 365일 (쇼핑검색광고브랜드형 상품별 광고효과보고서)
+- SHOPPINGBRANDPRODUCT_CONVERSION: 365일 (쇼핑검색광고브랜드형 상품전환보고서)
+- CRITERION: 365일 (타게팅 성과 보고서)
+- CRITERION_CONVERSION: 365일 (타게팅 전환 보고서)
 
 
 ==== Q. statType 을 통해서 제공되는 보고서 종류
