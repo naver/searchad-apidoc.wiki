@@ -445,42 +445,42 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 
 
 ==== Q. 확장소재 유형은 어떻게 되나요?
-확장소재 코드와 숫자형 코드는 아래와 같이 연결이 됩니다.
+확장소재 코드와 숫자형 코드는 아래와 같이 연결이 되며, 캠페인별로 사용가능한 확장소재 유형도 명시하였습니다. 
 
 * 확장소재 유형
 [width=100%, options="header"]
 |==========================
-| 확장소재 유형 | 숫자형 코드 | 확장소재명 
-| PHONE | 1 | 전화번호
-| LOCATION | 2 | 위치정보
-| BOOKING | 3 | 네이버 예약
-| TALK | 4 | 네이버 톡톡
-| CALCULATION | 5 | 계산
-| HEADLINE | 6 | 추가제목
-| DESCRIPTION | 7 | 홍보문구
-| SUB_LINKS | 8 | 서브링크
-| PRICE_LINKS | 9 | 가격링크
-| PROMOTION | 10 | 추가홍보문구
-| SHOPPING_EXTRA | 11 | 쇼핑 상품 부가정보
-| POWER_LINK_IMAGE | 12 | 파워링크 이미지
-| IMAGE_SUB_LINKS | 13 | 이미지형 서브링크
-| PLACE | 14 | 플레이스 정보
-| CATALOG_RELEASE_DATE | 15 | 카탈로그 신제품
-| CATALOG_EXTRA | 16 | 카탈로그 부가정보
-| CATALOG_DETAIL | 17 | 카탈로그 상세정보
-| CATALOG_IMAGE | 18 | 카톨로그 제품이미지
-| CATALOG_PROMOTION | 19 | 카탈로그 홍보문구
-| CATALOG_EVENT | 20 | 카탈로그 이벤트
-| CATALOG_MOVIE | 21 | 카탈로그 제품영상
-| CATALOG_PURCHASE_CONDITION | 22 | 카탈로그  구매조건
-| CATALOG_BRAND_MESSAGE | 23 | 카탈로그 브랜드메시지
-| NAVER_TV_VIDEO | 24 | 홍보 영상
-| NAVER_BLOG_REVIEW | 25 | 블로그 리뷰
-| SHOPPING_BRAND_IMAGE | 26 | 쇼핑 브랜드 이미지
-| SHOPPING_BRAND_VIDEO | 27 | 쇼핑 브랜드 동영상
-| SHOPPING_BRAND_BROADCAST | 28 | 쇼핑 브랜드 라이브
-| SHOPPING_BRAND_EVENT | 29 | 쇼핑 브랜드 이벤트
-| PLACE_SMART_ORDER | 30 | 플레이스 네이버 주문
-| PLACE_BEAUTY_STYLE | 31 | 플레이스 뷰티스타일
-| DESCRIPTION_EXTRA | 32 | 추가설명
+| 확장소재 유형 | 숫자형 코드 | 확장소재명 | 사용가능한 캠페인 유형
+| PHONE | 1 | 전화번호 | WEB_SITE
+| LOCATION | 2 | 위치정보 | WEB_SITE
+| BOOKING | 3 | 네이버 예약 | WEB_SITE
+| TALK | 4 | 네이버 톡톡 | WEB_SITE, SHOPPING
+| CALCULATION | 5 | 계산 | WEB_SITE
+| HEADLINE | 6 | 추가제목 | WEB_SITE
+| DESCRIPTION | 7 | 홍보문구 | WEB_SITE
+| SUB_LINKS | 8 | 서브링크 | WEB_SITE
+| PRICE_LINKS | 9 | 가격링크 | WEB_SITE
+| PROMOTION | 10 | 추가홍보문구 | SHOPPING
+| SHOPPING_EXTRA | 11 | 쇼핑 상품 부가정보 | SHOPPING
+| POWER_LINK_IMAGE | 12 | 파워링크 이미지 | WEB_SITE
+| IMAGE_SUB_LINKS | 13 | 이미지형 서브링크 | WEB_SITE
+| PLACE | 14 | 플레이스 정보 | WEB_SITE
+| CATALOG_RELEASE_DATE | 15 | 카탈로그 신제품 | SHOPPING
+| CATALOG_EXTRA | 16 | 카탈로그 부가정보 | SHOPPING
+| CATALOG_DETAIL | 17 | 카탈로그 상세정보 | SHOPPING
+| CATALOG_IMAGE | 18 | 카톨로그 제품이미지 | SHOPPING
+| CATALOG_PROMOTION | 19 | 카탈로그 홍보문구 | SHOPPING
+| CATALOG_EVENT | 20 | 카탈로그 이벤트 | SHOPPING
+| CATALOG_MOVIE | 21 | 카탈로그 제품영상 | SHOPPING
+| CATALOG_PURCHASE_CONDITION | 22 | 카탈로그  구매조건 | SHOPPING
+| CATALOG_BRAND_MESSAGE | 23 | 카탈로그 브랜드메시지 | SHOPPING
+| NAVER_TV_VIDEO | 24 | 홍보 영상 | WEB_SITE
+| NAVER_BLOG_REVIEW | 25 | 블로그 리뷰 | WEB_SITE
+| SHOPPING_BRAND_IMAGE | 26 | 쇼핑 브랜드 이미지 | SHOPPING
+| SHOPPING_BRAND_VIDEO | 27 | 쇼핑 브랜드 동영상 | SHOPPING
+| SHOPPING_BRAND_BROADCAST | 28 | 쇼핑 브랜드 라이브 | SHOPPING
+| SHOPPING_BRAND_EVENT | 29 | 쇼핑 브랜드 이벤트 | depreciated
+| PLACE_SMART_ORDER | 30 | 플레이스 네이버 주문 | PLACE
+| PLACE_BEAUTY_STYLE | 31 | 플레이스 뷰티스타일 | PLACE
+| DESCRIPTION_EXTRA | 32 | 추가설명 | WEB_SITE
 |==========================
