@@ -479,7 +479,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | SHOPPING_BRAND_IMAGE | 26 | 쇼핑 브랜드 이미지 | SHOPPING
 | SHOPPING_BRAND_VIDEO | 27 | 쇼핑 브랜드 동영상 | SHOPPING
 | SHOPPING_BRAND_BROADCAST | 28 | 쇼핑 브랜드 라이브 | SHOPPING
-| SHOPPING_BRAND_EVENT | 29 | 쇼핑 브랜드 이벤트 | depreciated
+| SHOPPING_BRAND_EVENT | 29 | 쇼핑 브랜드 이벤트 | SHOPPING
 | PLACE_SMART_ORDER | 30 | 플레이스 네이버 주문 | PLACE
 | PLACE_BEAUTY_STYLE | 31 | 플레이스 뷰티스타일 | PLACE
 | DESCRIPTION_EXTRA | 32 | 추가설명 | WEB_SITE
