@@ -503,6 +503,7 @@ targetTp값으로 RESTRICT_KEYWORD_TARGET, NON_SEARCH_KEYWORD_TARGET 값을 입�
 	"editTm": "2022-01-13T02:03:03.000Z"
 }
 ```
+
 ===== 노출 제한 키워드 추가 Request 예제(PUT)
 ```
 {
