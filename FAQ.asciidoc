@@ -424,6 +424,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | BRAND_ZONE | 8 | 브랜드 검색 브랜드존 그룹
 | SHOPPING_BRAND | 9 | 쇼핑 브랜드 그룹
 | LOCAL_AD | 10 | 플레이스 검색 그룹
+| BRAND_NEW | 11 | 신제품 검색 그룹
 |==========================
 
 * 비즈채널 유형
