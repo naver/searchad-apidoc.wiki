@@ -579,7 +579,6 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 ===== Q. 광고 소재 유형별 응답 JSON의 ad, adAttr 프로퍼티는 어떻게 되나요?
 - 공통 부분
 ```
-```
 {
     "nccAdId": "소재의 고유 번호(문자열)",
     "nccAdgroupId": "광고그룹의 고유 번호(문자열)",
