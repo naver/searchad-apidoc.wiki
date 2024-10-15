@@ -455,10 +455,9 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | BRAND_SEARCH_AD | 5 | 브랜드 검색 | 일반형 소재, 브랜드존 소재
 | PLACE_AD | 6 | 플레이스 | 지역소상공인 소재
 | CATALOG_AD| 7 | 쇼핑 검색 | 카탈로그형 소재
-| SHOPPING_BRAND_AD | 9 | 쇼핑 검색 | 쇼핑 브랜드형 소재
 | LOCAL_AD | 10 | 플레이스 | 플레이스 검색 소재
-| SHOPPING_BRAND_IMAGE_THUMBNAIL_AD | 11 | 쇼핑 검색 | 이미지 섬네일형 소재
-| SHOPPING_BRAND_IMAGE_BANNER_AD | 12 | 쇼핑 검색 | 이미지 배너형 소재
+| SHOPPING_BRAND_IMAGE_THUMBNAIL_AD | 11 | 쇼핑 검색 | 쇼핑 브랜드형 이미지 섬네일형 소재
+| SHOPPING_BRAND_IMAGE_BANNER_AD | 12 | 쇼핑 검색 | 쇼핑 브랜드형 이미지 배너형 소재
 | BRAND_SEARCH_NEW_AD | 13 | 브랜드 검색 | 신제품 검색형 소재
 | RSA_AD | 14 | 파워링크 | 반응형 소재
 |==========================
@@ -511,7 +510,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 - http://naver.github.io/searchad-apidoc/#/tags/Target
 - targetTp값으로 RESTRICT_KEYWORD_TARGET, NON_SEARCH_KEYWORD_TARGET 값을 입력합니다.
 
-===== 검색어 없는경우 광고 노출 제외 기능 사용(PUT)
+===== Q. 검색어 없는경우 광고 노출 제외 기능 사용(PUT)
 ```
 {
 	"nccTargetId": "tgt-a001-02-XXXXXX",
@@ -524,7 +523,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 }
 ```
 
-===== 노출 제한 키워드 추가 Request 예제 - 광고그룹(PUT)
+===== Q. 노출 제한 키워드 추가 Request 예제 - 광고그룹(PUT)
 - ownerId에 광고그룹의 ID를 입력 합니다.
 - 광고그룹은 쇼핑 캠페인에 속한 광고그룹에 유효합니다.
 ```
@@ -539,7 +538,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 }
 ```
 
-===== 노출 제한 키워드 추가 Request 예제 - 광고소재(PUT)
+===== Q. 노출 제한 키워드 추가 Request 예제 - 광고소재(PUT)
 - ownerId에 소재의 ID를 입력 합니다.
 - 소재는 쇼핑 캠페인에 속한 광고그룹의 소재입니다.
 ```
@@ -554,7 +553,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 }
 ```
 
-===== 노출 제한 키워드 제거 Request 예제(PUT)
+===== Q. 노출 제한 키워드 제거 Request 예제(PUT)
 - 위의 추가 요청에서 제거하고자 하는 키워드를 빼고 요청하시면 됩니다. (이 요청에서 키워드가 빠지면 서버에서 이미 등록된 키워드가 있을 경우 제거 합니다.)
 ```
 {
@@ -571,8 +570,228 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 }
 ```
 
-===== 공유예산은 몇개까지 생성할 수 있나요?
+===== Q. 공유예산은 몇개까지 생성할 수 있나요?
 - 광고주별 캠페인용 공유예산은 최대 20개까지 생성가능합니다.
 - 광고주별 광고그룹용 공유예산은 최대 20개까지 생성가능합니다.
 - 캠페인용 공유예산에 포함되는 캠페인의 개수는 최대 200개까지 입니다.
 - 광고그룹용 공유예산에 포함되는 광고그룹의 개수는 최대 200개까지 입니다.
+
+===== Q. 광고 소재 유형별 응답 JSON의 ad, adAttr 프로퍼티는 어떻게 되나요?
+- 공통 부분
+```
+```
+{
+    "nccAdId": "소재의 고유 번호(문자열)",
+    "nccAdgroupId": "광고그룹의 고유 번호(문자열)",
+    "customerId": 광고 계정 번호(숫자),
+    "inspectStatus": "검수 상태 코드",
+    "type": "광고소재 유형",
+    "ad": {/* 광고소재 정보 */},
+    "adAttr": {/* 광고소재 속성 */},
+    "userLock": false, /* 광고주의 노출 중지 설정 여부 */
+    "enable": true, /* 검색광고 외부 연동시 상태값 */
+    "status": "소재의 계산된 상태 코드",
+    "statusReason": "소재의 계산된 상태 이유 코드",
+    "referenceKey": "검색광고 외부 연동시 키값(ex. 쇼핑의 경우 nvmid, 네이버 플레이스 고유번호 등)"
+}
+```
+- TEXT_45 파워링크 단일형 소재 ad 프로퍼티 JSON 예제
+  ```
+  {
+    "description": "노출 광고소재의 설명 부분",
+    "headline": "노출 광고소재의 제목 부분",
+    "mobile": {
+        "display": "http://www.naver.com(PC 표시 URL)",
+        "final": "http://www.naver.com(PC 랜딩 페이지 URL)"
+    },
+    "pc": {
+        "display": "http://www.naver.com(모바일 표시 URL)",
+        "final": "http://www.naver.com(모바일 랜딩 페이지 URL)"
+    }
+  }
+  ```
+- TEXT_45 파워링크 단일형 소재 adAttr 프로퍼티 JSON 예제
+  ```
+  {}
+  ```
+- SHOPPING_PRODUCT_AD 쇼핑 검색 상품형 소재 ad 프로퍼티 JSON 예제
+
+```
+{
+    "imagePath": "추가 이미지 패스",
+    "productName": "상품 이름",
+    "imageHeight": 이미지 높이(숫자),
+    "imageWidth": 이미지 너비(숫자),
+    "imageColorCode": "색상코드(숫자)"
+}
+```
+- SHOPPING_PRODUCT_AD 쇼핑 검색 상품형 소재 adAttr 프로퍼티 JSON 예제
+```
+{
+    "bidAmt": 입찰가(숫자, 그룹 입찰가 사용시 무시됨),
+    "useGroupBidAmt": 그룹 입찰가 사용 여부(boolean)
+}
+```
+
+- CONTENTS_AD_INFORMATION 파워컨텐츠 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "companyName": "업체명",
+    "contentImages": ["컨텐츠 이미지 목록"],
+    "contentIssueDate": "컨텐츠 발행일",
+    "description": "광고소재 설명",
+    "headline": "광고소재 제목",
+    "imageHeight": 노출용 이미지 높이(숫자),
+    "imagePath": "노출용 이미지",
+    "imageWidth": 노출용 이미지 너비(숫자),
+    "mobile": {
+        "display": "http://www.naver.com(PC 표시 URL)",
+        "final": "http://www.naver.com(PC 랜딩 페이지 URL)"
+    },
+    "pc": {
+        "display": "http://www.naver.com(PC 표시 URL)",
+        "final": "http://www.naver.com(PC 랜딩 페이지 URL)"
+    },
+    "representImage": 대표이미지 인덱스(숫자),
+    "useContentImage": "컨텐츠 이미지 사용여부(Y/N)",
+    "profileImgUrlOrg": "프로필 이미지",
+    "useProfileImage": "프로필 이미지 사용여부(Y/N)",
+    "medicalNo": "의료 심의 번호",
+    "assets": 반응형 소재에만 존재
+}
+```
+- CONTENTS_AD_INFORMATION 파워컨텐츠 소재 adAttr 프로퍼티 JSON 예제
+```
+{}
+```
+- BRAND_SEARCH_AD 브랜드 검색 | 일반형 소재, 브랜드존 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "dittoId": "광고소재 저장소 고유 번호",
+    "thumbnail": "광고소재 썸네일"
+}
+```
+- BRAND_SEARCH_AD 파워컨텐츠 소재 adAttr 프로퍼티 JSON 예제
+```
+{}
+```
+- PLACE_AD 지역소상공인 소재 ad 프로퍼티 JSON 예제
+```
+{}
+```
+- PLACE_AD 지역소상공인 소재 adAttr 프로퍼티 JSON 예제
+```
+{}
+```
+- CATALOG_AD 쇼핑 검색 카탈로그형 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "imagePath": "이미지 패스",
+    "catalogType": "MAKER",
+    "imageHeight": "이미지 높이",
+    "imageWidth": "이미지 너비",
+    "imageColorCode": "컬러 코드"
+}
+```
+- CATALOG_AD 쇼핑 검색 카탈로그형 소재 adAttr 프로퍼티 JSON 예제
+```
+{
+    "bidAmt": 입찰가(숫자, 그룹 입찰가 사용시 무시됨),
+    "useGroupBidAmt": 그룹 입찰가 사용 여부(boolean)
+}
+```
+- LOCAL_AD 플레이스 검색 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "description": "광고소재 설명",
+    "images": [이미지 목록],
+    "info": {
+        "address": "주소",
+        "localCategoryName": "업종명",
+        "name": "업체 이름",
+        "openingHours": [
+            "매일 11:30~22:00",
+            "매일 14:30~17:30 Break time"
+        ],
+        "sid": "네이버 플레이스 고유번호"
+    },
+    "medicalNo": "의료심의 번호"
+}
+```
+- LOCAL_AD 플레이스 검색 소재 adAttr 프로퍼티 JSON 예제
+```
+{}
+```
+- SHOPPING_BRAND_IMAGE_THUMBNAIL_AD 쇼핑 검색 이미지 섬네일형 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "description": "광고소재의 설명 문구",
+    "extraDescription": "광고소재의 추가 설명 문구",
+    "headline": "광고소재의 제목 문구",
+    "image": "이미지 패스",
+    "landingUrl": "랜딩 페이지 URL",
+    "logoImage": "로고 이미지 패스"
+}
+```
+- SHOPPING_BRAND_IMAGE_THUMBNAIL_AD 쇼핑 검색 이미지 섬네일형 소재 adAttr 프로퍼티 JSON 예제
+```
+{}
+```
+- SHOPPING_BRAND_IMAGE_BANNER_AD 쇼핑 검색 이미지 배너형 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "description": "광고소재의 설명 문구",
+    "headline": "광고소재의 제목 문구",
+    "image": "이미지 패스",
+    "logoImage": "로고 이미지 패스"
+}
+```
+- SHOPPING_BRAND_IMAGE_BANNER_AD 쇼핑 검색 이미지 배너형 소재 adAttr 프로퍼티 JSON 예제
+```
+{}
+```
+- BRAND_SEARCH_NEW_AD 브랜드 검색 신제품 검색형 소재 ad 프로퍼티 JSON 예제
+```
+{
+    "dittoId": "소재 저장소 고유 번호",
+    "thumbnail": "소재 썸네일",
+    "productReleaseDate": "제품 출시일"
+}
+```
+- BRAND_SEARCH_NEW_AD 브랜드 검색 신제품 검색형 소재 ad 프로퍼티 JSON 예제
+```
+{}
+```
+- RSA_AD 파워링크 반응형 소재 ad 프로퍼티 JSON 예제
+  ```
+  {
+    "description": "노출 광고소재의 설명 부분",
+    "headline": "노출 광고소재의 제목 부분",
+    "mobile": {
+        "display": "http://www.naver.com(PC 표시 URL)",
+        "final": "http://www.naver.com(PC 랜딩 페이지 URL)"
+    },
+    "pc": {
+        "display": "http://www.naver.com(모바일 표시 URL)",
+        "final": "http://www.naver.com(모바일 랜딩 페이지 URL)"
+    }
+  }
+  ```
+- RSA_AD 파워링크 반응형 소재 adAttr 프로퍼티 JSON 예제
+  ```
+  {}
+  ```
+- RSA_AD 파워링크 반응형 소재 assets 프로퍼티 JSON 예제
+```
+{
+    "nccAssetId": "애셋 고유 번호",
+    "customerId": 광고 계정 번호,
+    "assetType": "애셋 유형 코드",
+    "assetData": {
+        "text": "애셋 데이터"
+    },
+    "inspectStatus": "검수 상태 코드",
+    "nccAdId": "광고소재 고유번호",
+    "linkType": "링크 유형"
+}
+```
