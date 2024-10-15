@@ -445,6 +445,23 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | SHOPPING_BRAND | 12 | 네이버쇼핑 브랜드(쇼핑검색광고)
 |==========================
 
+* 광고소재 유형
+[width=100%, options="header"]
+|==========================
+| 문자열 코드 | 숫자 코드 | 캠페인 | 설명 
+| TEXT_45 | 1 | 파워링크 | 단일형 소재
+| SHOPPING_PRODUCT_AD | 2 | 쇼핑 검색 | 상품형 소재
+| CONTENTS_AD_INFORMATION | 3 | 파워컨텐츠 | 파워컨텐츠 소재
+| BRAND_SEARCH_AD | 5 | 브랜드 검색 | 일반형 소재, 브랜드존 소재
+| PLACE_AD | 6 | 플레이스 | 지역소상공인 소재
+| CATALOG_AD| 7 | 쇼핑 검색 | 카탈로그형 소재
+| SHOPPING_BRAND_AD | 9 | 쇼핑 검색 | 쇼핑 브랜드형 소재
+| LOCAL_AD | 10 | 플레이스 | 플레이스 검색 소재
+| SHOPPING_BRAND_IMAGE_THUMBNAIL_AD | 11 | 쇼핑 검색 | 이미지 섬네일형 소재
+| SHOPPING_BRAND_IMAGE_BANNER_AD | 12 | 쇼핑 검색 | 이미지 배너형 소재
+| BRAND_SEARCH_NEW_AD | 13 | 브랜드 검색 | 신제품 검색형 소재
+| RSA_AD | 14 | 파워링크 | 반응형 소재
+|==========================
 
 ==== Q. 확장소재 유형은 어떻게 되나요?
 확장소재 코드와 숫자형 코드는 아래와 같이 연결이 되며, 캠페인별로 사용가능한 확장소재 유형도 명시하였습니다. 
