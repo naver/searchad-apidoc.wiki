@@ -503,6 +503,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | DESCRIPTION_EXTRA | 32 | 추가설명 | WEB_SITE
 | SHOPPING_BRAND_DAY | 33 | 쇼핑 브랜드 데이 | SHOPPING
 | SHOPPING_WEB | 34 | 쇼핑 정보 | WEB_SITE
+| WEBSITE_INFO | 35 | 웹사이트정보 | WEB_SITE
 |==========================
 
 ==== Q. 쇼핑 검색의 노출제외 키워드와 검색어 없는 경우 노출 제외 기능은 어떻게 등록하나요?
