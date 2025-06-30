@@ -527,12 +527,13 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 ==== Q. 노출 제한 키워드 추가 Request 예제 - 광고그룹(PUT)
 - ownerId에 광고그룹의 ID를 입력 합니다.
 - 광고그룹은 쇼핑 캠페인에 속한 광고그룹에 유효합니다.
+- type 값은 1(exact),2(phrase)을 나타냅니다. 
 ```
 {
 	"ownerId": "grp-a001-02-XXXXXX",
 	"targetTp": "RESTRICT_KEYWORD_TARGET",
 	"nccTargetId": "tgt-a001-02-XXXXX",
-	"target": [{"keyword": "대출"}, {"keyword": "꽃배달"}],
+	"target": [{"keyword": "대출", "type": 1}, {"keyword": "꽃배달", "type": 1}],
 	"delFlag": false,
 	"regTm": "2023-01-13T02:03:03.000Z",
 	"editTm": "2023-01-13T02:03:03.000Z"
@@ -547,7 +548,7 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 	"ownerId": "nad-a001-02-XXXXX",
 	"targetTp": "RESTRICT_KEYWORD_TARGET",
 	"nccTargetId": "tgt-a001-02-XXXXX",
-	"target": [{"keyword": "대출"}, {"keyword": "꽃배달"}],
+	"target": [{"keyword": "대출", "type": 2}, {"keyword": "꽃배달", "type":2}],
 	"delFlag": false,
 	"regTm": "2023-01-13T02:03:03.000Z",
 	"editTm": "2023-01-13T02:03:03.000Z"
