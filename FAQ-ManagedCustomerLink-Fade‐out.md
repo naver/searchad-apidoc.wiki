@@ -2,7 +2,7 @@
 
 ---
 
-== FAQ
+## FAQ
 
 #### Q. 기존 ManagedCustomerLink API 로 접근가능한 계정목록 (MYCLIENTS) 을 조회하고 있었는데, 신규 API 로는 어떻게 조회 하면 되나요?
 
