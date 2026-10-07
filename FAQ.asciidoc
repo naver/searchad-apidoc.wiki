@@ -494,11 +494,11 @@ DELETE /ncc/adgroups/grp-a001-01-ZZZZZZZZ/restricted-keywords?ids=rst-a001-00-XX
 | CATALOG_BRAND_MESSAGE | 23 | 카탈로그 브랜드메시지 | SHOPPING
 | NAVER_TV_VIDEO | 24 | 홍보 영상 | WEB_SITE
 | NAVER_BLOG_REVIEW | 25 | 블로그 리뷰 | WEB_SITE
-| SHOPPING_BRAND_IMAGE | 26 | 쇼핑 브랜드 이미지 | SHOPPING
-| SHOPPING_BRAND_VIDEO | 27 | 쇼핑 브랜드 동영상 | SHOPPING
+| SHOPPING_BRAND_VIDEO | 26 | 쇼핑 브랜드 동영상 | SHOPPING
+| SHOPPING_BRAND_IMAGE | 27 | 쇼핑 브랜드 이미지 | SHOPPING
 | SHOPPING_BRAND_BROADCAST | 28 | 쇼핑 브랜드 라이브 | SHOPPING
-| SHOPPING_BRAND_EVENT | 29 | 쇼핑 브랜드 이벤트 | SHOPPING
-| PLACE_SMART_ORDER | 30 | 플레이스 네이버 주문 | PLACE
+| PLACE_SMART_ORDER | 29 | 플레이스 네이버 주문 | PLACE
+| SHOPPING_BRAND_EVENT | 30 | 쇼핑 브랜드 이벤트 | SHOPPING
 | PLACE_BEAUTY_STYLE | 31 | 플레이스 뷰티스타일 | PLACE
 | DESCRIPTION_EXTRA | 32 | 추가설명 | WEB_SITE
 | SHOPPING_BRAND_DAY | 33 | 쇼핑 브랜드 데이 | SHOPPING
