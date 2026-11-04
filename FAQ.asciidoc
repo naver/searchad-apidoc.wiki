@@ -173,6 +173,7 @@ https://saedu.naver.com/help/faq/ncc/view.nhn?faqSeq=180
 |10 | 울산광역시
 |11 | 인천광역시
 |17 | 세종특별자치시
+|18 | 전남광주통합특별시
 |1 | 강원도
 |2 | 경기도
 |3 | 경상남도
